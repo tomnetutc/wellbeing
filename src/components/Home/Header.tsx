@@ -22,6 +22,15 @@ const customAccordionProps = {
   cardTextThird: "",
 };
 
+// The WBEAT description panel on its own, used at the top of the Wellbeing dashboard tab.
+export function WbeatAccordion(): JSX.Element {
+  return (
+    <Container className="text-center">
+      <CustomAccordion customAccordionProps={customAccordionProps} />
+    </Container>
+  );
+}
+
 export default function Header(): JSX.Element {
   return (
     <Container className="text-center">

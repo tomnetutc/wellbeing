@@ -1,0 +1,75 @@
+/* WBEAT navbar — mirrors the TMD dashboard navbar (brand left; Home/About/Dashboard right; indicator tabs on dashboard pages) */
+.wb-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 57px;
+  padding: 6px 20px;
+  background: #fff;
+}
+
+.wb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #212529;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.wb-brand:hover { color: #212529; }
+.wb-brand-icon { width: 38px; height: 38px; flex-shrink: 0; }
+.wb-brand-text { font-size: 1.3rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wb-brand-short { display: none; font-size: 1.3rem; font-weight: 700; }
+
+.wb-nav-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.wb-nav-links { display: flex; gap: 4px; }
+
+.wb-nav-link {
+  padding: 6px 12px;
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.wb-nav-link:hover { color: rgba(0, 0, 0, 0.85); }
+.wb-nav-link.active { color: #000; font-weight: 700; }
+
+.wb-nav-options { display: flex; gap: 8px; padding-bottom: 4px; }
+
+.wb-nav-option {
+  border: 1px solid #dee2e6;
+  background: #fff;
+  border-radius: 18px;
+  padding: 5px 16px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.wb-nav-option:hover { background: #f1f6fc; border-color: #c6d8ee; }
+.wb-nav-option.active { background: #e3eefa; border-color: #9cbde4; color: #1f4f86; font-weight: 600; }
+.wb-nav-option:focus-visible { outline: 2px solid #3073b9; outline-offset: 2px; }
+
+@media (max-width: 991px) {
+  .wb-brand-text { display: none; }
+  .wb-brand-short { display: inline; }
+}
+
+@media (max-width: 600px) {
+  .wb-navbar { flex-wrap: wrap; }
+  .wb-nav-right { width: 100%; align-items: flex-start; }
+  .wb-nav-options { flex-wrap: wrap; }
+}
