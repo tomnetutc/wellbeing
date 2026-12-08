@@ -10,7 +10,7 @@ export function Content(): JSX.Element {
       <Col lg={9}>
         <section style={{ textAlign: "justify" }}>
           <h3 id="section1" className="mt-4 fw-bold contenthead">
-            About the platform
+            About
           </h3>
           <p className="mt-4">
             The TOMNET wellbeing platform is an open-source activity/time
@@ -233,7 +233,7 @@ export function Content(): JSX.Element {
         </section>
         <section style={{ textAlign: "justify" }}>
           <h3 id="section5" className="mt-4 fw-bold contenthead">
-            Data source
+            Data Source
           </h3>
           <p className="mt-4">
             The primary data source for these analyses is the American Time Use

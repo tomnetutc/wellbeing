@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 
 export const ABOUT_SECTIONS = [
-  { id: "section1", label: "About the platform" },
+  { id: "section1", label: "About" },
   { id: "section2", label: "Wellbeing scoring method" },
   { id: "section3", label: "Time poverty computation" },
   { id: "section4", label: "Zero trip-making computation" },
-  { id: "section5", label: "Data source" },
+  { id: "section5", label: "Data Source" },
   { id: "section6", label: "Team" },
   { id: "section7", label: "Citations" },
 ];
