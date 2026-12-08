@@ -43,7 +43,7 @@ export default function Header(): JSX.Element {
       </h6>
       <span className="d-block mt-4 mb-4 lead fs-5">
         Measurement of wellbeing is critical for addressing social disparities
-        and promoting equitable and sustainable living. Here, we present three
+        and promoting sustainable living. Here, we present three
         activity/time use-based wellbeing indicators that are designed to assess
         how wellbeing has changed over time and place for different population
         subgroups.

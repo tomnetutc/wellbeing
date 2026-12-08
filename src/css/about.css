@@ -1,0 +1,30 @@
+/* WBEAT About — same layout as the T4D and CARE About pages, in the WBEAT yellow */
+.wb-about-page { color: #333; }
+.wb-about-sidebar {
+  position: fixed; left: 0; top: 57px; width: 250px; height: calc(100vh - 57px);
+  background: linear-gradient(180deg, #ffffff 0%, var(--wb-lighter) 100%);
+  border-right: 1px solid var(--wb-border); box-shadow: 2px 0 20px rgba(0,0,0,.03);
+  overflow-y: auto; z-index: 10;
+}
+.wb-about-sidebar ul { list-style: none; margin: 0; padding: 2rem .75rem; display: flex; flex-direction: column; gap: .25rem; }
+.wb-about-sidebar a {
+  position: relative; display: flex; align-items: center; padding: .875rem 1rem .875rem 1.5rem;
+  border-radius: 8px; color: #555; font-size: 15px; line-height: 1.5; text-decoration: none; overflow: hidden;
+  transition: background .25s, color .25s, transform .25s;
+}
+.wb-about-indicator { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--wb-primary); border-radius: 0 3px 3px 0; opacity: 0; transition: width .25s, opacity .25s; }
+.wb-about-sidebar a:hover { background: rgba(243,177,83,.12); color: var(--wb-ink); transform: translateX(4px); }
+.wb-about-sidebar a.active { background: linear-gradient(90deg, rgba(243,177,83,.22) 0%, rgba(243,177,83,.06) 100%); color: var(--wb-ink); font-weight: 500; box-shadow: 0 2px 8px rgba(243,177,83,.15); }
+.wb-about-sidebar a:hover .wb-about-indicator, .wb-about-sidebar a.active .wb-about-indicator { width: 3px; opacity: 1; }
+.wb-about-sidebar a:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(243,177,83,.4); }
+.wb-about-content { margin-left: 250px; padding: 24px 60px 40px 40px; max-width: 1150px; font-size: 16px; line-height: 1.6; }
+.wb-about-content .row > .col-lg-3:first-child { display: none; }
+.wb-about-content .row > .col-lg-9 { flex: 0 0 100%; max-width: 100%; }
+.wb-about-content .contenthead { padding-bottom: .5rem; border-bottom: 2px solid var(--wb-primary); color: #333; margin-top: 2.5rem !important; }
+.wb-about-content section:first-child .contenthead { margin-top: 1rem !important; }
+.wb-about-content img { max-width: 100%; height: auto; }
+.wb-about-footer { margin-left: 250px; }
+@media (max-width: 900px) {
+  .wb-about-sidebar { display: none; }
+  .wb-about-content, .wb-about-footer { margin-left: 0; padding: 20px; }
+}

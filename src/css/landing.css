@@ -1,9 +1,18 @@
-/* WBEAT landing page and footer — same structure as the TMD homepage */
+/* WBEAT landing page and footer — same structure as the TMD homepage.
+   Identity colour: warm yellow (Irfan, Nov 30), built from the yellow of WBEAT's own dashboard banner. */
+:root {
+  --wb-primary: #F3B153;
+  --wb-deep: #B9770E;
+  --wb-ink: #7A4E06;
+  --wb-light: #FFF4DC;
+  --wb-lighter: #FFFBF0;
+  --wb-border: #F1DDB0;
+}
 .wb-landing, .wb-dashboard { color: #333; }
 .wb-dashboard { padding-top: 22px; }
 
 .wb-hero {
-  background: #f5f9ff;
+  background: linear-gradient(180deg, var(--wb-lighter) 0%, var(--wb-light) 100%);
   text-align: center;
   padding: 44px 20px 40px;
 }
@@ -14,7 +23,7 @@
   line-height: 1;
   font-weight: 900;
   letter-spacing: 0.02em;
-  color: #1f4f86;
+  color: var(--wb-deep);
 }
 
 .wb-hero-subtitle { margin: 12px 0 4px; font-size: 24px; color: #595959; }
@@ -24,17 +33,17 @@
   border: none;
   border-radius: 20px;
   padding: 8px 22px;
-  background: #3073b9;
-  color: #fff;
+  background: var(--wb-primary);
+  color: #3b2a07;
   font-size: 14px;
   letter-spacing: 0.04em;
   cursor: pointer;
-  box-shadow: 0 3px 10px rgba(48, 115, 185, 0.3);
+  box-shadow: 0 3px 10px rgba(243, 177, 83, 0.4);
   transition: background 0.15s, transform 0.15s;
 }
 
-.wb-btn:hover { background: #255f9c; transform: translateY(-1px); }
-.wb-btn:focus-visible { outline: 3px solid #9cbde4; outline-offset: 2px; }
+.wb-btn:hover { background: #EBA03A; transform: translateY(-1px); }
+.wb-btn:focus-visible { outline: 3px solid #F7CF8F; outline-offset: 2px; }
 
 .wb-landing-body { max-width: 1140px; margin: 0 auto; padding: 32px 20px 24px; }
 
@@ -74,8 +83,8 @@
   transition: background 0.15s, transform 0.15s;
 }
 
-.wb-indicator:hover { background: #f5f9ff; transform: translateY(-2px); color: inherit; }
-.wb-indicator-title { font-size: 20px; font-weight: 700; color: #1f4f86; }
+.wb-indicator:hover { background: var(--wb-lighter); transform: translateY(-2px); color: inherit; }
+.wb-indicator-title { font-size: 20px; font-weight: 700; color: var(--wb-deep); }
 .wb-indicator-text { font-size: 15px; line-height: 1.55; color: #555; max-width: 320px; }
 
 .wb-features { display: flex; flex-direction: column; }
@@ -87,15 +96,15 @@
   padding: 26px 22px;
 }
 
-.wb-feature.shaded { background: #f5f9ff; }
+.wb-feature.shaded { background: var(--wb-lighter); }
 
 .wb-feature-num {
   flex-shrink: 0;
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #3073b9;
-  color: #fff;
+  background: var(--wb-primary);
+  color: #3b2a07;
   font-weight: 700;
   font-size: 18px;
   display: flex;

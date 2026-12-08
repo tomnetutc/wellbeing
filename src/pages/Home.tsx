@@ -57,11 +57,7 @@ const INDICATORS = [
 
 const FEATURES = [
   {
-    title: "Three Activity-Based Indicators",
-    text: "WBEAT translates time use and activity participation patterns into three complementary indicators: a wellbeing score, time poverty, and zero-trip making.",
-  },
-  {
-    title: "Two Decades of National Data",
+    title: "Decades of National Data",
     text: "All indicators are computed from every edition of the American Time Use Survey since 2003, so trends can be tracked from year to year, including through the COVID-19 pandemic.",
   },
   {
@@ -70,7 +66,7 @@ const FEATURES = [
   },
   {
     title: "Maps, Rankings, and Downloads",
-    text: "Explore how each indicator varies across states and years, see the states with the highest and lowest values, and download the underlying numbers.",
+    text: "Explore how each indicator varies across states and years, see the states with the highest and lowest values, and download the underlying values.",
   },
 ];
 
@@ -94,8 +90,8 @@ export function Home(): JSX.Element {
 
       <div className="wb-landing-body">
         <p className="wb-intro">
-          Measurement of wellbeing is critical for addressing social disparities and promoting equitable and
-          sustainable living. WBEAT presents three activity and time use based indicators, designed to assess how
+          Measurement of wellbeing is critical for addressing social disparities and promoting sustainable
+          living. WBEAT presents three activity and time use based indicators, designed to assess how
           wellbeing has changed over time and place for different population subgroups in the United States.
         </p>
 
