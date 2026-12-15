@@ -304,6 +304,7 @@ export function Content(): JSX.Element {
           <a href="https://www.linkedin.com/in/srikanth-kini/" target="_blank" className="no-underline"> P. Srikanth Kini</a>,
           <a href="https://www.linkedin.com/in/ashwathbhat98/" target="_blank" className="no-underline"> Ashwath Bhat Laxminarayana</a>,
           <a href="https://www.linkedin.com/in/roshan--varghese/" target="_blank" className="no-underline"> Roshan Varghese</a>,
+          <a href="https://www.linkedin.com/in/mohammedzaid1609/" target="_blank" className="no-underline"> Mohammed Zaid</a>,
           <a href="https://search.asu.edu/profile/980477" target="_blank" className="no-underline"> Ram M. Pendyala</a>,
           <a href="https://www.caee.utexas.edu/prof/bhat/home.html" target="_blank" className="no-underline"> Chandra Bhat</a>
           </p>

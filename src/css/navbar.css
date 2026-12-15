@@ -75,3 +75,10 @@
   .wb-nav-right { width: 100%; align-items: flex-start; }
   .wb-nav-options { flex-wrap: wrap; }
 }
+
+/* Dec 8 (Irfan): same navbar look as TMD and T3D — larger dark title, 16px links,
+   current page shown in black (no underline or bold), light separators. */
+.wb-brand-text, .wb-brand-short { font-size: 1.5rem; font-weight: 700; color: #000; }
+.wb-nav-link { padding: 8px; font-size: 16px; color: rgba(0, 0, 0, 0.65); }
+.wb-nav-link.active { color: #000; font-weight: 400; box-shadow: none; }
+.wb-nav-sep { color: rgba(0, 0, 0, 0.25); padding: 0 6px; }
