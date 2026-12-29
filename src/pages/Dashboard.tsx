@@ -6,6 +6,7 @@ import Wellbeing from "../components/Home/Wellbeing";
 import { TimePoverty } from "../components/Home/TimePoverty";
 import TpHeatMap from "../components/Home/TpHeatMap";
 import { ZeroTrip } from "../components/Home/ZeroTrip";
+import "../css/dashboard.css";
 import ZTHeatMap from "../components/Home/ZTHeatMap";
 import { hideFlagCounter, tracking } from "../utils/Helpers";
 import "../css/landing.css";

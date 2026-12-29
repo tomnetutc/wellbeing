@@ -1,0 +1,36 @@
+/* Dec 29: dashboard pages in the same design language as TMD, T3D and T4:
+   light grey canvas, every section in a white card, plain section headings
+   with a rule under them, and the intro as a white card with the WBEAT accent. */
+.wb-dashboard { background: #f4f5f7; padding: 20px 0 36px; }
+.wb-dashboard > .container {
+  background: #fff;
+  border: 1px solid #e3e6ea;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+.wb-dashboard > .container > .row { margin-top: 0 !important; }
+.wb-dashboard .hr-spec { display: none; }
+.wb-dashboard h4.fw-bold {
+  font-size: 1.15rem;
+  font-weight: 600 !important;
+  color: #212529;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #d9dde3;
+}
+/* Intro: white card with the warm WBEAT accent on the left, not a yellow block */
+.wb-dashboard > .text-center.container { background: transparent; border: none; box-shadow: none; padding: 0; }
+.wb-dashboard .accordion .card {
+  background: #fff;
+  border: 1px solid #e3e6ea;
+  border-left: 4px solid var(--wb-primary, #d99a1e);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
+  overflow: hidden;
+}
+.wb-dashboard .accordion .card-header,
+.wb-dashboard .accordion .card-header * { background: #fff !important; border: none; color: #212529 !important; }
+.wb-dashboard .accordion .card-body { background: #fff !important; text-align: left; }
+.wb-dashboard .table-responsive { margin: 0; }
